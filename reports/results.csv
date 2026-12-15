@@ -1,0 +1,11 @@
+id,prediction,human_label,checks,missing_facts
+qa-001,pass,pass,"{""required_facts"": true, ""forbidden_phrases"": true, ""minimum_length"": true}",
+qa-002,pass,pass,"{""required_facts"": true, ""forbidden_phrases"": true, ""minimum_length"": true}",
+qa-003,fail,fail,"{""required_facts"": false, ""forbidden_phrases"": false, ""minimum_length"": true}",query; relational databases
+qa-004,pass,pass,"{""required_facts"": true, ""forbidden_phrases"": true, ""minimum_length"": true}",
+qa-005,fail,fail,"{""required_facts"": false, ""forbidden_phrases"": false, ""minimum_length"": true}",retrieves; ground
+qa-006,pass,pass,"{""required_facts"": true, ""forbidden_phrases"": true, ""minimum_length"": true}",
+qa-007,pass,pass,"{""required_facts"": true, ""forbidden_phrases"": true, ""minimum_length"": true}",
+qa-008,pass,pass,"{""required_facts"": true, ""forbidden_phrases"": true, ""minimum_length"": true}",
+qa-009,pass,pass,"{""required_facts"": true, ""forbidden_phrases"": true, ""minimum_length"": true}",
+qa-010,fail,fail,"{""required_facts"": false, ""forbidden_phrases"": false, ""minimum_length"": true}",predicted positive; actually positive

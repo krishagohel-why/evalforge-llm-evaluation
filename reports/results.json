@@ -1,0 +1,171 @@
+{
+  "run_id": "112aadd0-3060-434d-986b-bbcb86be0da1",
+  "timestamp": "2026-12-15T19:21:03.706945+00:00",
+  "dataset": "data/benchmark.jsonl",
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "cohen_kappa": 1.0,
+    "pass_rate": 0.7,
+    "sample_count": 10
+  },
+  "results": [
+    {
+      "id": "qa-001",
+      "question": "What is Python?",
+      "candidate_answer": "Python is a high-level programming language used for general-purpose software development.",
+      "prediction": "pass",
+      "checks": {
+        "required_facts": true,
+        "forbidden_phrases": true,
+        "minimum_length": true
+      },
+      "missing_facts": [],
+      "forbidden_phrases_found": [],
+      "human_label": "pass"
+    },
+    {
+      "id": "qa-002",
+      "question": "What is an API?",
+      "candidate_answer": "An API is an interface that allows software systems to communicate with each other.",
+      "prediction": "pass",
+      "checks": {
+        "required_facts": true,
+        "forbidden_phrases": true,
+        "minimum_length": true
+      },
+      "missing_facts": [],
+      "forbidden_phrases_found": [],
+      "human_label": "pass"
+    },
+    {
+      "id": "qa-003",
+      "question": "What does SQL do?",
+      "candidate_answer": "SQL is a programming language for designing web page layouts.",
+      "prediction": "fail",
+      "checks": {
+        "required_facts": false,
+        "forbidden_phrases": false,
+        "minimum_length": true
+      },
+      "missing_facts": [
+        "query",
+        "relational databases"
+      ],
+      "forbidden_phrases_found": [
+        "web page layouts"
+      ],
+      "human_label": "fail"
+    },
+    {
+      "id": "qa-004",
+      "question": "What is cloud computing?",
+      "candidate_answer": "Cloud computing provides on-demand access to computing resources over the internet.",
+      "prediction": "pass",
+      "checks": {
+        "required_facts": true,
+        "forbidden_phrases": true,
+        "minimum_length": true
+      },
+      "missing_facts": [],
+      "forbidden_phrases_found": [],
+      "human_label": "pass"
+    },
+    {
+      "id": "qa-005",
+      "question": "What is RAG?",
+      "candidate_answer": "RAG creates answers without retrieving any external information.",
+      "prediction": "fail",
+      "checks": {
+        "required_facts": false,
+        "forbidden_phrases": false,
+        "minimum_length": true
+      },
+      "missing_facts": [
+        "retrieves",
+        "ground"
+      ],
+      "forbidden_phrases_found": [
+        "without retrieving"
+      ],
+      "human_label": "fail"
+    },
+    {
+      "id": "qa-006",
+      "question": "What is a transformer in NLP?",
+      "candidate_answer": "A transformer is a neural network architecture that uses attention mechanisms to process sequences.",
+      "prediction": "pass",
+      "checks": {
+        "required_facts": true,
+        "forbidden_phrases": true,
+        "minimum_length": true
+      },
+      "missing_facts": [],
+      "forbidden_phrases_found": [],
+      "human_label": "pass"
+    },
+    {
+      "id": "qa-007",
+      "question": "Why do we use unit tests?",
+      "candidate_answer": "Unit tests verify small units of code and help catch regressions during development.",
+      "prediction": "pass",
+      "checks": {
+        "required_facts": true,
+        "forbidden_phrases": true,
+        "minimum_length": true
+      },
+      "missing_facts": [],
+      "forbidden_phrases_found": [],
+      "human_label": "pass"
+    },
+    {
+      "id": "qa-008",
+      "question": "What is overfitting?",
+      "candidate_answer": "Overfitting occurs when a model memorizes training data and performs poorly on unseen data.",
+      "prediction": "pass",
+      "checks": {
+        "required_facts": true,
+        "forbidden_phrases": true,
+        "minimum_length": true
+      },
+      "missing_facts": [],
+      "forbidden_phrases_found": [],
+      "human_label": "pass"
+    },
+    {
+      "id": "qa-009",
+      "question": "What is Docker?",
+      "candidate_answer": "Docker is a platform for packaging applications and dependencies into containers.",
+      "prediction": "pass",
+      "checks": {
+        "required_facts": true,
+        "forbidden_phrases": true,
+        "minimum_length": true
+      },
+      "missing_facts": [],
+      "forbidden_phrases_found": [],
+      "human_label": "pass"
+    },
+    {
+      "id": "qa-010",
+      "question": "What is precision in classification?",
+      "candidate_answer": "Precision measures the proportion of all actual positive cases that were found.",
+      "prediction": "fail",
+      "checks": {
+        "required_facts": false,
+        "forbidden_phrases": false,
+        "minimum_length": true
+      },
+      "missing_facts": [
+        "predicted positive",
+        "actually positive"
+      ],
+      "forbidden_phrases_found": [
+        "all actual positive cases"
+      ],
+      "human_label": "fail"
+    }
+  ]
+}
